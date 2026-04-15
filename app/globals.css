@@ -1,26 +1,57 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f7f0e4;
+  --foreground: #1f1a17;
+  --card: rgba(255, 251, 245, 0.8);
+  --muted: #6d6258;
+  --border: rgba(31, 26, 23, 0.12);
+  --accent: #d56d38;
+  --accent-strong: #a2461d;
+  --accent-soft: #f2d8c8;
+  --shadow: 0 24px 80px rgba(120, 75, 42, 0.16);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-space-grotesk);
+  --font-mono: var(--font-ibm-plex-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background:
+    radial-gradient(circle at top left, rgba(250, 203, 168, 0.55), transparent 35%),
+    radial-gradient(circle at top right, rgba(245, 224, 172, 0.45), transparent 30%),
+    linear-gradient(180deg, #f9f4eb 0%, #f4ede0 50%, #efe5d5 100%);
 }
 
 body {
-  background: var(--background);
+  background: transparent;
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: rgba(213, 109, 56, 0.18);
+}
+
+.glass-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
 }
