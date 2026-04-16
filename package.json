@@ -1,19 +1,30 @@
 {
-  "name": "portfolio-mcp-server",
-  "version": "1.0.0",
-  "description": "MCP server exposing Praveen R's portfolio data as tools for AI assistants",
-  "type": "module",
-  "main": "src/index.js",
+  "name": "mcp-project",
+  "version": "0.1.0",
+  "private": true,
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "node --watch src/index.js"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
   },
-  "keywords": ["mcp", "portfolio", "praveen"],
-  "author": "Praveen R",
-  "license": "ISC",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.29.0",
-    "cors": "^2.8.6",
-    "express": "^5.2.1"
+    "google-auth-library": "^10.6.2",
+    "googleapis": "^171.4.0",
+    "groq-sdk": "^1.1.2",
+    "next": "16.2.3",
+    "next-auth": "^4.24.13",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.3",
+    "tailwindcss": "^4",
+    "typescript": "^5"
   }
 }
