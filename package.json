@@ -1,0 +1,19 @@
+{
+  "name": "portfolio-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server exposing Praveen R's portfolio data as tools for AI assistants",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["mcp", "portfolio", "praveen"],
+  "author": "Praveen R",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
